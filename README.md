@@ -98,7 +98,7 @@ The executable Spring Boot jar and external Python HTTP demo were verified local
 
 To run the package: `mvn package` then `java -jar target/settlement-ledger-1.0.0.jar`.
 
-The GitHub Actions configuration is provided to run Maven verification on a Java 21 runner; hosted CI has not been independently observed as passing.
+The GitHub Actions configuration is provided to run Maven verification on a Java 21 runner; [Hosted Java CI passed on the default branch](https://github.com/BulentEmreMollamehmetoglu/settlement-ledger/actions/runs/50884564931).
 
 ## Scope and tradeoffs
 
